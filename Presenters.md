@@ -57,6 +57,7 @@ public func createPresenterFactory() -> ChatItemPresenterFactoryProtocol {
 And provide your own class to that creates Presenters, getting rid of the builders.
 
 # TL;DR
+* Manage presentation of a `ChatItemProtocol`
 * 1-to-1 relationship with `ChatItemProtocol` and same life time.
 * 1-to-many relationship with `UICollectionViewCell`. Different cells may be given to the presenter as they are created or reused by the UICollectionView
 * Checkout `BaseChatItemPresenter`. It will hold a reference the visible cell so you can forget about cell reuse
