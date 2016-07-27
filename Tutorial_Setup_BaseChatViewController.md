@@ -3,7 +3,11 @@
 ### 1. Subclass `BaseChatViewController`
 
 ```swift
-class ChatViewController: BaseChatViewController {}
+import Chatto
+import ChattoAdditions
+
+class ChatViewController: BaseChatViewController {
+}
 ```
 ### 2. Provide a input view by overriding `createChatInputView`
 
@@ -43,6 +47,7 @@ private func createPhotoInputItem() -> PhotosChatInputItem {
 }
 
 ```
+Learn more about [[ChatInputBar]]
 
 ### 3. Map messages to presenters by overriding `createPresenterBuilders`
 ```swift
@@ -64,5 +69,18 @@ override func createPresenterBuilders() -> [ChatItemType: [ChatItemPresenterBuil
         "photo-message-type": [photoMessagePresenter],
     ]
 }
+```
+
+Lear more about [[Presenters]]
+
+### 4. Setup the data source
+```swift
+override func viewDidLoad() {
+    super.viewDidLoad()
+    self.chatDataSource = YourDataSource()
+}
 
 ```
+
+Lear more about [[Data source]]
+
