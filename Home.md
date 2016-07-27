@@ -30,7 +30,7 @@ ChattoAdditions is a companion framework for Chatto
 #### Learn more:
 * [[BaseMessageCollectionViewCell]] (todo)
 * [[BaseMessagePresenter]] (todo)
-* [[ChatInputBar]] (todo)
+* [[ChatInputBar]]
 
 # Tutorials
 * Setup BaseChatViewController as in ChattoApp (todo)
