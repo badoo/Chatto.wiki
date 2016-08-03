@@ -34,5 +34,5 @@ ChattoAdditions is a companion framework for Chatto
 
 # Tutorials
 * [Setup BaseChatViewController as in ChattoApp](https://github.com/badoo/Chatto/wiki/Tutorial_Setup_BaseChatViewController)
-* Add a new type of message (from scratch) (todo)
+* [Add a custom cell (from scratch)](https://github.com/badoo/Chatto/wiki/Tutorial_Add_Custom_Cell)
 * Add a new type of message (inheriting from BaseMessageCollectionViewCell<ViewT>) (todo)
