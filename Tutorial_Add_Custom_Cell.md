@@ -7,10 +7,10 @@ Note that this is based just in Chatto framework, so from now on we're ignoring 
 Let's say we want to create a time separator that appears before the first message sent on each day. The UI will be really simple: just a simple text centered with the date of the day. 
 
 ## What's needed:
- * **[TimeSeparatorCollectionViewCell](https://github.com/badoo/Chatto/blob/dev/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorCollectionViewCell.swift)**: Subclass of `UICollectionViewCell` with our UI
- * **[TimeSeparatorModel](https://github.com/badoo/Chatto/blob/dev/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorModel.swift)**: A `ChatItemProtocol` holding the data needed to configure the TimeSeparatorCollectionViewCell.
- * **[TimeSeparatorPresenter](https://github.com/badoo/Chatto/blob/dev/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorPresenter.swift)**: Will be responsible for configuring the `TimeSeparatorCollectionViewCell` with the `TimeSeparatorModel`. Besides, it will have to register the cell in the UICollectionView and provide the height needed to render the cell. Learn more about the responsabilities of [[Presenters]]
- * **[TimeSeparatorPresenterBuilder](https://github.com/badoo/Chatto/blob/dev/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorPresenter.swift)**: Will be responsible for creating a `TimeSeparatorPresenter` given a `TimeSeparatorModel`. It will be used during the [[Update-flow]]
+ * **[TimeSeparatorCollectionViewCell](https://github.com/badoo/Chatto/blob/master/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorCollectionViewCell.swift)**: Subclass of `UICollectionViewCell` with our UI
+ * **[TimeSeparatorModel](https://github.com/badoo/Chatto/blob/master/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorModel.swift)**: A `ChatItemProtocol` holding the data needed to configure the TimeSeparatorCollectionViewCell.
+ * **[TimeSeparatorPresenter](https://github.com/badoo/Chatto/blob/master/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorPresenter.swift)**: Will be responsible for configuring the `TimeSeparatorCollectionViewCell` with the `TimeSeparatorModel`. Besides, it will have to register the cell in the UICollectionView and provide the height needed to render the cell. Learn more about the responsabilities of [[Presenters]]
+ * **[TimeSeparatorPresenterBuilder](https://github.com/badoo/Chatto/blob/master/ChattoApp/ChattoApp/Source/Time%20Separator/TimeSeparatorPresenter.swift)**: Will be responsible for creating a `TimeSeparatorPresenter` given a `TimeSeparatorModel`. It will be used during the [[Update-flow]]
 
  
 ## Gluing all together
