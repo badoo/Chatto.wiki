@@ -54,7 +54,7 @@ public func createPresenterFactory() -> ChatItemPresenterFactoryProtocol {
     return ChatItemPresenterFactory(presenterBuildersByType: self.createPresenterBuilders())
 }
 ```
-And provide your own class to that creates Presenters, getting rid of the builders.
+And provide your own class that creates Presenters, getting rid of the builders.
 
 # TL;DR
 * Manage presentation of a `ChatItemProtocol`
