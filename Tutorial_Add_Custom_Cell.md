@@ -1,6 +1,6 @@
 # Tutorial: how to add a new cell to Chatto
 
-You may want to create a cell from scratch to implement things like banners, time separators or your custom text cells.s
+You may want to create a cell from scratch to implement things like banners, time separators or your custom text cells.
 
 Note that this is based just in Chatto framework, so from now on we're ignoring that ChattoAdditions even exits.
 
