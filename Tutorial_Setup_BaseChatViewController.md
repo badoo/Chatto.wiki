@@ -71,7 +71,7 @@ override func createPresenterBuilders() -> [ChatItemType: [ChatItemPresenterBuil
 }
 ```
 
-Lear more about [[Presenters]]
+Learn more about [[Presenters]]
 
 ### 4. Setup the data source
 ```swift
@@ -82,5 +82,5 @@ override func viewDidLoad() {
 
 ```
 
-Lear more about [[Data source]]
+Learn more about [[Data source]]
 
