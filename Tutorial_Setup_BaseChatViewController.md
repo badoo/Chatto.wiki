@@ -40,7 +40,7 @@ private func createTextInputItem() -> TextChatInputItem {
 
 private func createPhotoInputItem() -> PhotosChatInputItem {
     let item = PhotosChatInputItem(presentingController: self)
-    item.photoInputHandler = { [weak self] image in
+    item.photoInputHandler = { [weak self] image, imageSource in
       // Your handling logic
     }
     return item
